@@ -1,0 +1,57 @@
+# ==============================================================================
+# Sharing (Android + Rust + .NET 8 Windows Host) - .gitignore
+# ==============================================================================
+
+# --- Android / Gradle / Kotlin / CMake / NDK ---
+.gradle/
+build/
+app/build/
+app/.cxx/
+web/build/
+local.properties
+local_project_options.json
+captures/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.jks
+*.keystore
+!debug.keystore
+
+# --- Rust / Cargo ---
+target/
+**/target/
+Cargo.lock
+
+# --- .NET 8 Windows Client & Portable Builds ---
+windows-client/bin/
+windows-client/obj/
+dist-windows-portable/
+*.user
+*.suo
+*.cache
+*.pfx
+
+# --- Legacy Web / Node / Bun / Parcel ---
+web/node_modules/
+web/.parcel-cache/
+web/dist/web_app/*.map
+# Keep our unified single-file v11 UI in web/dist/web_app/ tracked!
+!web/dist/
+!web/dist/web_app/
+!web/dist/web_app/index.html
+!web/dist/web_app/icon-192.png
+!web/dist/web_app/manifest.webmanifest
+
+# --- IDEs & OS ---
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak

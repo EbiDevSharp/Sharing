@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/B_BrowserShare"
+        android:icon="@drawable/line_share"
+        android:title="@string/share" />
+    <item
+        android:id="@+id/B_Messages"
+        android:icon="@drawable/ic_paper_plane"
+        android:title="@string/messages" />
+    <item
+        android:id="@+id/B_Stream"
+        android:icon="@drawable/ic_camera"
+        android:title="@string/streaming" />
+    <item
+        android:id="@+id/B_Settings"
+        android:icon="@drawable/line_settings"
+        android:title="@string/settings" />
+</menu>
